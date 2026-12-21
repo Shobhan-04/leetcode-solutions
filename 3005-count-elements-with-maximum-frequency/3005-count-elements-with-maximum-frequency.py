@@ -2,25 +2,22 @@ class Solution:
     def maxFrequencyElements(self, nums: List[int]) -> int:
         '''
             Time complexity = O(n), 
-            Space complexity = O(1)
+            Space complexity = O(101) = O(1)
         '''
 
         n = len(nums)
 
-        max_freq, max_freq_elems_count = -1, 0
-        freq = [0] * 101
-        freq_count = 0
+        temp_list = [0] * 101
+
+        max_freq, count_elems = float('-inf'), 0
 
         for i in range(n) :
             num = nums[i]
-            freq[num] += 1
+            temp_list[num] += 1
+            max_freq = max(max_freq, temp_list[num]) 
 
-            freq_count = freq[num]
-
-            if(freq_count > max_freq) :
-                max_freq = freq_count
-                max_freq_elems_count = max_freq
-            elif(freq_count == max_freq) :
-                max_freq_elems_count += max_freq
-            
-        return max_freq_elems_count
+        for i in range(101) :
+            if(temp_list[i] == max_freq) :
+                count_elems += max_freq
+        
+        return count_elems
