@@ -9,15 +9,17 @@ class Solution:
 
         temp_list = [0] * 101
 
-        max_freq, count_elems = float('-inf'), 0
+        max_freq, count_elems = 0, 0
 
         for i in range(n) :
             num = nums[i]
             temp_list[num] += 1
-            max_freq = max(max_freq, temp_list[num]) 
+            curr_freq = temp_list[num] 
 
-        for i in range(101) :
-            if(temp_list[i] == max_freq) :
+            if(curr_freq > max_freq) :
+                max_freq = curr_freq
+                count_elems = max_freq
+            elif(curr_freq == max_freq) :
                 count_elems += max_freq
-        
+
         return count_elems
