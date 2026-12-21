@@ -1,30 +1,31 @@
 class Solution {
     public int maxFrequencyElements(int[] nums) {
         /*
-            Optimal :-
-                Time complexity = O(n + 101) = O(n), 
-                Space complexity = O(101) = O(1)
+            Time complexity = O(n), 
+            Space complexity = O(101) = O(1)
         */
         
         int n = nums.length;
-        int[] freq = new int[101];
-        int maxFreq = -1;
-        int maxFreqElemsCount = 0;
+        
+        int[] tempArr = new int[101];
+        Arrays.fill(tempArr, 0);
 
-        for(int i = 0; i < n; i++){ // O(n)
+        int maxFreq = Integer.MIN_VALUE;
+
+        for(int i = 0; i < n; i++){
             int num = nums[i];
-            freq[num]++; 
-            
-            int freqCount = freq[num]; 
-           
-            if(freqCount > maxFreq){ 
-                maxFreq = freqCount;
-                maxFreqElemsCount =  maxFreq;
-            }else if(freqCount == maxFreq){
-                maxFreqElemsCount += maxFreq;
+            tempArr[num]++;
+            maxFreq = Math.max(maxFreq, tempArr[num]);
+        }
+
+        int countElems = 0;
+
+        for(int i = 0; i < 101; i++){
+            if(tempArr[i] == maxFreq){
+                countElems += maxFreq; 
             }
         }
 
-        return maxFreqElemsCount;
+        return countElems;
     }
 }
