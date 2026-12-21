@@ -1,29 +1,23 @@
 class Solution {
     public boolean isPrefixString(String s, String[] words) {
         /*
-            Time complexity = O(m^2) -> Due to the repeated string concatenation 
-            Space complexity = O(m)  
+            Time complexity = O(m + n), 
+            Space complexity = O(1)
         */
-        
-        int m = s.length(), n = words.length;
 
-        String tempStr = words[0];
-        int k = tempStr.length();
+        int m = s.length();
+        int i = 0;
 
-        int i = 1;
+        for(String word : words){ // O(m)
+            int n = word.length();
 
-        // Base condition :-
-        if(n == 0) return(s.isEmpty());
+            for(int j = 0; j < n; j++){ // O(n)
+                if(i < m && word.charAt(j) == s.charAt(i)) i++;
+                else return false;
+            }
 
-        while(k < m && i < n){
-            String word = words[i];
-            tempStr += word;
-            k = tempStr.length();
-
-            i++;
+            if(i == m) return true;
         }
-
-        if(tempStr.equals(s)) return true;
 
         return false;
     }
