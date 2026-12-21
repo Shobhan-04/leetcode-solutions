@@ -10,19 +10,19 @@ class Solution {
         int[] tempArr = new int[101];
         Arrays.fill(tempArr, 0);
 
-        int maxFreq = Integer.MIN_VALUE;
+        int maxFreq = 0, countElems = 0;
 
-        for(int i = 0; i < n; i++){
+        for(int i = 0; i < n; i++){ // O(n)
             int num = nums[i];
             tempArr[num]++;
-            maxFreq = Math.max(maxFreq, tempArr[num]);
-        }
 
-        int countElems = 0;
+            int currFreq = tempArr[num];
 
-        for(int i = 0; i < 101; i++){
-            if(tempArr[i] == maxFreq){
-                countElems += maxFreq; 
+            if(currFreq > maxFreq){
+                maxFreq = currFreq;
+                countElems = maxFreq;
+            }else if(currFreq == maxFreq){
+                countElems += maxFreq;
             }
         }
 
