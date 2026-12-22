@@ -272,6 +272,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3866-first-unique-even-element](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3866-first-unique-even-element/) | Easy |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4048-count-values-with-equally-spaced-occurrences-i/) | Easy |
+| [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4049-count-values-with-equally-spaced-occurrences-ii/) | Medium |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 | [4057-number-of-intersecting-interval-pairs-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4057-number-of-intersecting-interval-pairs-ii/) | Medium |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4061-minimum-queen-moves-to-reach-target/) | Easy |
@@ -407,6 +408,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3866-first-unique-even-element](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3866-first-unique-even-element/) | Easy |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4048-count-values-with-equally-spaced-occurrences-i/) | Easy |
+| [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4049-count-values-with-equally-spaced-occurrences-ii/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## String
 | Problem Name | Difficulty |
