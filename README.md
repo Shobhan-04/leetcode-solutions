@@ -261,6 +261,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3693-climbing-stairs-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3708-longest-fibonacci-subarray](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3708-longest-fibonacci-subarray/) | Medium |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
@@ -397,6 +398,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3866-first-unique-even-element](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3866-first-unique-even-element/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
@@ -546,6 +548,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 | [4057-number-of-intersecting-interval-pairs-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4057-number-of-intersecting-interval-pairs-ii/) | Medium |
@@ -687,6 +690,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
+| [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3723-maximize-sum-of-squares-of-digits/) | Medium |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
