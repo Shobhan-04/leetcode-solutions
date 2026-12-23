@@ -513,6 +513,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2947-count-beautiful-substrings-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2947-count-beautiful-substrings-i/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3931-check-adjacent-digit-differences](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3931-check-adjacent-digit-differences/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
