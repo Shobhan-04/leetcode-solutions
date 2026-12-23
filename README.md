@@ -520,6 +520,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3931-check-adjacent-digit-differences](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3931-check-adjacent-digit-differences/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
+| [4006-count-valid-prefixes](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4006-count-valid-prefixes/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -614,6 +615,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3866-first-unique-even-element](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3866-first-unique-even-element/) | Easy |
+| [4006-count-valid-prefixes](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4006-count-valid-prefixes/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
