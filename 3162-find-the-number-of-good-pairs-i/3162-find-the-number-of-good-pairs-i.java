@@ -1,7 +1,7 @@
 class Solution {
     public int numberOfPairs(int[] nums1, int[] nums2, int k) {
         /*
-            Time complexity = O(n + m), 
+            Time complexity = O(n * m), 
             Space complexity = O(1)
         */
         
