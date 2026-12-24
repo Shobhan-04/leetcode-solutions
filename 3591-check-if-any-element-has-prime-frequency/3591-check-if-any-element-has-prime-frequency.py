@@ -13,13 +13,17 @@ class Solution:
         '''
             Brute force approach :-
                 Time complexity = O(n), 
-                Space complexity = O(n) -> Auxiliary space for the freq_dict
+                Space complexity = O(1) -> Auxiliary space for the freq_lst
         '''
 
         n = len(nums)
-        freq_dict = Counter(nums)
+        freq_lst = [0] * 101
 
-        for elem, freq_of_elem in freq_dict.items() :
+        for i in range(n) :
+            num = nums[i]
+            freq_lst[num] += 1
+
+        for freq_of_elem in freq_lst :
             if(self.isPrime(freq_of_elem)) :
                 return True
         
