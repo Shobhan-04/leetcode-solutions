@@ -273,6 +273,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3866-first-unique-even-element](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3866-first-unique-even-element/) | Easy |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4048-count-values-with-equally-spaced-occurrences-i/) | Easy |
@@ -416,6 +417,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3866-first-unique-even-element](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3866-first-unique-even-element/) | Easy |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4048-count-values-with-equally-spaced-occurrences-i/) | Easy |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4049-count-values-with-equally-spaced-occurrences-ii/) | Medium |
@@ -574,6 +576,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 | [4057-number-of-intersecting-interval-pairs-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4057-number-of-intersecting-interval-pairs-ii/) | Medium |
@@ -831,6 +834,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3360-stone-removal-game](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3379-transformed-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3379-transformed-array/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
