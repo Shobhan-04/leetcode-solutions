@@ -7,15 +7,24 @@ class Solution:
 
         m, n = len(nums1), len(nums2)
         total_num_of_pairs = 0
+        freq_nums2 = [0] * 51
 
-        for i in range(m) :
+        for j in range(n) : # O(n)
+            num_j = nums2[j]
+            freq_nums2[num_j] += 1
+
+        for i in range(m) : # O(m)
             num_i = nums1[i]
+            if(num_i % k != 0) :
+                continue
+            
+            target = (num_i // k)
+            for d in range(1, int(sqrt(target)) + 1) :
+                if(target % d == 0) :
+                    total_num_of_pairs += freq_nums2[d]
+                    other = (target // d)
+                
+                    if(other != d and other <= 50) :
+                        total_num_of_pairs += freq_nums2[other]
 
-            for j in range(n) :
-                num_j = nums2[j]
-                divisor = (num_j * k)
-
-                if(num_i % divisor == 0) :
-                    total_num_of_pairs += 1
-        
         return total_num_of_pairs
