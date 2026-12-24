@@ -11,9 +11,9 @@ class Solution:
 
     def checkPrimeFrequency(self, nums: List[int]) -> bool:
         '''
-            Brute force approach :-
+            Better approach :-
                 Time complexity = O(n), 
-                Space complexity = O(1) -> Auxiliary space for the freq_lst
+                Space complexity = O(1)
         '''
 
         n = len(nums)
