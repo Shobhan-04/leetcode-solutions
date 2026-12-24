@@ -12,20 +12,19 @@ class Solution {
     public boolean checkPrimeFrequency(int[] nums) {
         /*
             Time complexity = O(n), 
-            Space complexity = O(n) -> Auxiliary space for the freqMap.
+            Space complexity = O(101) = O(1)
         */
         
         int n = nums.length;
-        HashMap<Integer, Integer> freqMap = new HashMap<>();
+        int[] freqArr = new int[101];
 
         for(int i = 0; i < n; i++){
             int num = nums[i];
-            freqMap.put(num, freqMap.getOrDefault(num, 0) + 1);
+            freqArr[num]++;
         }
 
-        for(Map.Entry<Integer, Integer> entry : freqMap.entrySet()){
-            int elem = entry.getKey(), freqOfElem = entry.getValue();
-
+        for(int i = 0; i < 101; i++){
+            int freqOfElem = freqArr[i];
             if(isPrime(freqOfElem)) return true;
         }
 
