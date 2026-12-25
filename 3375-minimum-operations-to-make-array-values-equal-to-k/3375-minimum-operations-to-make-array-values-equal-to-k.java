@@ -1,21 +1,23 @@
 class Solution {
     public int minOperations(int[] nums, int k) {
         /*
-            Time complexity = O(n), 
-            Space complexity = O(n) -> Auxiliary space for the uniqueSet.
+            Optimal approach :-
+                Time complexity = O(n), 
+                Space complexity = O(1)
         */
         
         int n = nums.length;
-        int minNumOfOps = Integer.MAX_VALUE;
-        HashSet<Integer> uniqueSet = new HashSet<>();
+        int minNumOfOps = 0;
+        boolean[] seenArr = new boolean[101];
 
         for(int i = 0; i < n; i++){
             int num = nums[i];
             if(num < k) return -1;
-            if(num > k) uniqueSet.add(num);
+            if(num > k && !seenArr[num]){
+                seenArr[num] = true;
+                minNumOfOps++;
+            }
         }
-
-        minNumOfOps = uniqueSet.size();
 
         return minNumOfOps;
     }
