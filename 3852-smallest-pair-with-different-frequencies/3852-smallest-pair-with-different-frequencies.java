@@ -2,34 +2,31 @@ class Solution {
     public int[] minDistinctFreqPair(int[] nums) {
         /*
             Time complexity = O(n), 
-            Space complexity = O(1)
+            Space complexity = O(n) -> Auxiliary space for the freq_dict.
         */
         
         int n = nums.length;
-        int[] result = new int[2];
-        Arrays.fill(result, -1);
 
         TreeMap<Integer, Integer> freqMap = new TreeMap<>();
 
-        for(int i = 0; i < n; i++){
+        for(int i = 0; i < n; i++){ // O(n)
             int num = nums[i];
             freqMap.put(num, freqMap.getOrDefault(num, 0) + 1);
         }
 
-        int minKey = Integer.MAX_VALUE, maxValue = Integer.MIN_VALUE;
-        int x = freqMap.firstKey();
-        int freqX = freqMap.get(x);
+        int x = freqMap.firstKey(); // Extract the first key from the freqMap.
+        int freqX = freqMap.get(x); // Get the value that corresponds to the first key.
+
+        int y = Integer.MAX_VALUE;
 
         for(Map.Entry<Integer, Integer> entry : freqMap.entrySet()){
-            int key = entry.getKey(), value = entry.getValue();
+            int num = entry.getKey(), count = entry.getValue();
 
-            if(key > x && value != freqX){
-                result[0] = x;
-                result[1] = key;
-                break;
+            if(count != freqX && num < y){
+                y = num;
             }
         }
 
-        return result;
+        return(y == Integer.MAX_VALUE ? new int[]{-1, -1} : new int[]{x, y});
     }
 }
