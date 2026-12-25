@@ -3,26 +3,25 @@ class Solution:
         '''
             Brute Force approach :-
                 Time complexity = O(n), 
-                Space complexity = O(n) -> Auxiliary space for the seen_set.
+                Space complexity = O(1) 
         '''
 
         n = len(nums)
         
         i = 0
-        min_num_of_ops = float('inf')
+        min_num_of_ops = 0
 
-        seen_set = set()
+        seen_arr = [False] * 101
 
         while(i < n) :
             num = nums[i]
 
             if(num < k) :
                 return -1
-            elif(num > k) :
-                seen_set.add(num)
+            elif(num > k and not seen_arr[num]) :
+                seen_arr[num] = True
+                min_num_of_ops += 1
 
             i += 1
-        
-        min_num_of_ops = len(seen_set)
         
         return min_num_of_ops
