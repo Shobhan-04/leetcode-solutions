@@ -1,23 +1,24 @@
 class Solution:
     def countQuadruplets(self, nums: list[int]) -> int:
         '''
-            Time complexity = O(n^2), 
-            Space complexity = O(n^2) -> Auxiliary space for the freq_dict.
+            Time complexity = O(n^3), 
+            Space complexity = O(101) = O(1)
         '''
 
         n = len(nums)
-        freq_dict = dict()
+        freq_lst = [0] * 101
         quadruplets_count = 0
 
-        for b in range(n - 3, 0, -1) :
-            c = (b + 1)
+        for c in range(n - 2, 1, -1) :
+            freq_lst[nums[c + 1]] += 1
 
-            for d in range(c + 1, n) :
-                diff = (nums[d] - nums[c])
-                freq_dict[diff] = freq_dict.get(diff, 0) + 1
-        
-            for a in range(b) :
-                sum = (nums[a] + nums[b])
-                quadruplets_count += freq_dict.get(sum, 0)
+            for b in range(c - 1, 0, -1) :
+                m = len(freq_lst)
+            
+                for a in range(b) :
+                    sum = (nums[a] + nums[b] + nums[c])
+
+                    if(sum >= 0 and sum < m) :
+                        quadruplets_count += freq_lst[sum]
             
         return quadruplets_count
