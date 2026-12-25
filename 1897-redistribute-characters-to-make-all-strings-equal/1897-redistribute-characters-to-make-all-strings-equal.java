@@ -1,8 +1,8 @@
 class Solution {
     public boolean makeEqual(String[] words) {
         /*
-            Time complexity = O(n), 
-            Space complexity = O(n) -> Auxiliary space for the HashMap.
+            Time complexity = O(n * m), 
+            Space complexity = O(1) 
         */
         
         int n = words.length;
