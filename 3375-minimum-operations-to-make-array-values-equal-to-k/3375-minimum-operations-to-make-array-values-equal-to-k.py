@@ -1,7 +1,7 @@
 class Solution:
     def minOperations(self, nums: List[int], k: int) -> int:
         '''
-            Brute Force approach :-
+            Optimal approach :-
                 Time complexity = O(n), 
                 Space complexity = O(1) 
         '''
