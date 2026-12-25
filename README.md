@@ -258,6 +258,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3164-find-the-number-of-good-pairs-ii/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3375-minimum-operations-to-make-array-values-equal-to-k/) | Easy |
 | [3379-transformed-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3379-transformed-array/) | Easy |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3392-count-subarrays-of-length-three-with-a-condition/) | Easy |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/) | Easy |
@@ -416,6 +417,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3164-find-the-number-of-good-pairs-ii/) | Medium |
+| [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3375-minimum-operations-to-make-array-values-equal-to-k/) | Easy |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/) | Easy |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
