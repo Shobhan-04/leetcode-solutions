@@ -2,11 +2,11 @@ class Solution {
     public boolean makeEqual(String[] words) {
         /*
             Time complexity = O(n * m), 
-            Space complexity = O(1) 
+            Space complexity = O(26) = O(1) 
         */
         
         int n = words.length;
-        HashMap<Character, Integer> freqMap = new HashMap<>();
+        int[] freqArr = new int[26];
 
         for(int i = 0; i < n; i++){
             String word_i = words[i];
@@ -14,11 +14,11 @@ class Solution {
 
             for(int j = 0; j < m; j++){
                 char word_iCh = word_i.charAt(j);
-                freqMap.put(word_iCh, freqMap.getOrDefault(word_iCh, 0) + 1);
+                freqArr[word_iCh - 'a']++;
             }
         }
 
-        for(int freqCount : freqMap.values()){
+        for(int freqCount : freqArr){
             if(freqCount % n != 0){
                 return false;
             }
