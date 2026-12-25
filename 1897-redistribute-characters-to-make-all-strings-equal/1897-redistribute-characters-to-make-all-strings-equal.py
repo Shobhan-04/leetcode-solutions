@@ -7,7 +7,7 @@ class Solution:
         '''
 
         n = len(words)
-        freq_dict = dict()
+        freq_lst = [0] * 26
 
         for i in range(n) :
             word_i = words[i]
@@ -15,9 +15,9 @@ class Solution:
 
             for j in range(m) :
                 word_i_ch = word_i[j]
-                freq_dict[word_i_ch] = freq_dict.get(word_i_ch, 0) + 1
+                freq_lst[ord(word_i_ch) - ord('a')] += 1
         
-        for freq_count in freq_dict.values() :
+        for freq_count in freq_lst :
             if(freq_count % n != 0) :
                 return False
         
