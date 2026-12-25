@@ -412,6 +412,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [2947-count-beautiful-substrings-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2947-count-beautiful-substrings-i/) | Medium |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3083-existence-of-a-substring-in-a-string-and-its-reverse/) | Easy |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3164-find-the-number-of-good-pairs-ii/) | Medium |
@@ -533,6 +534,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2828-check-if-a-string-is-an-acronym-of-words](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2828-check-if-a-string-is-an-acronym-of-words/) | Easy |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [2947-count-beautiful-substrings-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2947-count-beautiful-substrings-i/) | Medium |
+| [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3083-existence-of-a-substring-in-a-string-and-its-reverse/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3931-check-adjacent-digit-differences](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3931-check-adjacent-digit-differences/) | Easy |
