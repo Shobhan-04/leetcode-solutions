@@ -1,35 +1,23 @@
 class Solution {
-    public String reverse(String s){
-        int n = s.length();
-        int left = 0, right = (n - 1);
-        char[] chars = s.toCharArray();
-
-        while(left < right){
-            char temp = chars[left];
-            chars[left] = chars[right];
-            chars[right] = temp;
-
-            left++;
-            right--;
-        }
-
-        return new String(chars);
-    }
-
     public boolean isSubstringPresent(String s) {
         /*
-            Time complexity = O(n^2), 
-            Space complexity = O(n) -> Auxiliary space for storing the reverse string.
+            Optimal approach :-
+                Time complexity = O(n), 
+                Space complexity = O(1) -> seenSet stores (26 * 26) = 676 letters.
         */
         
         int n = s.length();
-        String revStr = reverse(s); // O(n)
+        HashSet<String> seenSet = new HashSet<>();
 
         for(int i = 0; i < n - 1; i++){ // O(n)
-            String subStr = s.substring(i, i + 2);
-            if(revStr.contains(subStr)){ // O(n)
-                return true;
-            }
+            char sCh = s.charAt(i), sNextCh = s.charAt(i + 1);
+
+            String subStr = "" + sCh + sNextCh;
+            String revSubStr = "" + sNextCh + sCh;
+
+            seenSet.add(subStr);
+
+            if(seenSet.contains(revSubStr)) return true;
         }
 
         return false;
