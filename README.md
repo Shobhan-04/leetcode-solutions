@@ -146,6 +146,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [0283-move-zeroes](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0318-maximum-product-of-word-lengths](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0318-maximum-product-of-word-lengths/) | Medium |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
+| [0384-shuffle-an-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0384-shuffle-an-array/) | Medium |
 | [0435-non-overlapping-intervals](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -788,6 +789,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [0241-different-ways-to-add-parentheses](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0241-different-ways-to-add-parentheses/) | Medium |
 | [0258-add-digits](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0258-add-digits/) | Easy |
 | [0319-bulb-switcher](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+| [0384-shuffle-an-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0384-shuffle-an-array/) | Medium |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [0415-add-strings](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0415-add-strings/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -1030,6 +1032,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0384-shuffle-an-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0384-shuffle-an-array/) | Medium |
 | [0535-encode-and-decode-tinyurl](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0535-encode-and-decode-tinyurl/) | Medium |
 ## Hash Function
 | Problem Name | Difficulty |
@@ -1069,4 +1072,8 @@ This repository is continuously updated as I solve more problems and strengthen 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0319-bulb-switcher/) | Medium |
+## Randomized
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0384-shuffle-an-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0384-shuffle-an-array/) | Medium |
 <!---LeetCode Topics End-->
