@@ -1,36 +1,32 @@
 class Solution:
-    def countEqualAdjacentPairs(self, s : str) -> int :
+    def countRotations(self, s: str, k: int) -> int:
+        '''
+            Optimized approach :-
+
+                Time complexity = O(n), 
+                Space complexity = O(n) -> Auxiliary space for the valid_rotation_indices.
+        '''
+        
         n = len(s)
-        count_pairs = 0
+        current_score = 0
 
         for i in range(n - 1) :
             s_ch, s_next_ch = s[i], s[i + 1]
 
             if(s_ch == s_next_ch) :
-                count_pairs += 1
+                current_score += 1
 
-        return count_pairs 
+        valid_rotation_indices = []
 
-    def getFilteredRotations(self, s : str, k : int) -> list[str] :
-        n = len(s)
-        equal_adjacent_strs_lst = []
+        for i in range(n) :
+            if(current_score == k) :
+                valid_rotation_indices.append(i)
+            
+            if(s[i] == s[(i + 1) % n]) :
+                current_score -= 1
+            if(s[(i + n - 1) % n] == s[i]) :
+                current_score += 1
 
-        for i in range(n):
-            rotated_string = s[i : ] + s[ : i]
-            score = self.countEqualAdjacentPairs(rotated_string)
-
-            if(score == k) :
-                equal_adjacent_strs_lst.append(rotated_string)
-        
-        return equal_adjacent_strs_lst
-
-    def countRotations(self, s: str, k: int) -> int:
-        '''
-            Time complexity = O(n^2), 
-            Space complexity = O(n^2) -> Auxiliary space for the equalAdjacentStrsList where there is n strings and O(n) strings per character => O(n * n) = O(n^2).
-        '''
-
-        equal_adjacent_strs_lst = self.getFilteredRotations(s, k)
-        rotations_count = len(equal_adjacent_strs_lst)
+        rotations_count = len(valid_rotation_indices)
         
         return rotations_count
