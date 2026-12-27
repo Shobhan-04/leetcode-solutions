@@ -531,6 +531,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2138-divide-a-string-into-groups-of-size-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2138-divide-a-string-into-groups-of-size-k/) | Easy |
+| [2194-cells-in-a-range-on-an-excel-sheet](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2194-cells-in-a-range-on-an-excel-sheet/) | Easy |
 | [2222-number-of-ways-to-select-buildings](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2222-number-of-ways-to-select-buildings/) | Medium |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2224-minimum-number-of-operations-to-convert-time/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
