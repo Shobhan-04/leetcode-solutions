@@ -550,6 +550,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3083-existence-of-a-substring-in-a-string-and-its-reverse/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3931-check-adjacent-digit-differences](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3931-check-adjacent-digit-differences/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
@@ -825,6 +826,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3894-traffic-signal-color](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 | [4061-minimum-queen-moves-to-reach-target](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4061-minimum-queen-moves-to-reach-target/) | Easy |
 ## Number Theory
@@ -868,6 +870,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3379-transformed-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3379-transformed-array/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
