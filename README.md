@@ -557,6 +557,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3992-rearrange-string-to-avoid-character-pair/) | Easy |
 | [4006-count-valid-prefixes](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4006-count-valid-prefixes/) | Easy |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -629,6 +630,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2461-maximum-sum-of-distinct-subarrays-with-length-k/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/) | Easy |
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -966,6 +968,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2947-count-beautiful-substrings-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2947-count-beautiful-substrings-i/) | Medium |
 | [2970-count-the-number-of-incremovable-subarrays-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2970-count-the-number-of-incremovable-subarrays-i/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4043-count-rotations-with-exactly-k-equal-adjacent-pairs/) | Easy |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
