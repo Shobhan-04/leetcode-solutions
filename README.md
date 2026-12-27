@@ -964,6 +964,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1291-sequential-digits](https://github.com/Shobhan-04/leetcode-solutions/tree/main/1291-sequential-digits/) | Medium |
 | [1995-count-special-quadruplets](https://github.com/Shobhan-04/leetcode-solutions/tree/main/1995-count-special-quadruplets/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2947-count-beautiful-substrings-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2947-count-beautiful-substrings-i/) | Medium |
