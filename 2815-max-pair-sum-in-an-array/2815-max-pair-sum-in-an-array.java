@@ -15,28 +15,27 @@ class Solution {
 
     public int maxSum(int[] nums) {
         /*
-            Better approach :-
+            Optimal approach :-
             
-                Time complexity = O(n^2), 
+                Time complexity = O(n), 
                 Space complexity = O(1)
         */
         
         int n = nums.length;
-        int maxDigitNumI = -1, maxDigitNumJ = -1;
+        int maxDigit = -1;
         int maxSum = -1;
+        int[] maxByDigit = new int[10];
+        Arrays.fill(maxByDigit, 0); 
 
         for(int i = 0; i < n; i++){ // O(n^2)
-            int numI = nums[i];
-            maxDigitNumI = getLargestDigitNum(numI);
+            int num = nums[i];
+            maxDigit = getLargestDigitNum(num);
 
-            for(int j = (i + 1); j < n; j++){ // O(n^2)
-                int numJ = nums[j];
-                maxDigitNumJ = getLargestDigitNum(numJ);
-
-                if(maxDigitNumI == maxDigitNumJ){
-                    maxSum = Math.max(maxSum, numI + numJ);
-                }
+            if(maxByDigit[maxDigit] > 0){
+                maxSum = Math.max(maxSum, maxByDigit[maxDigit] + num);
             }
+
+            maxByDigit[maxDigit] = Math.max(maxByDigit[maxDigit], num);
         }
 
         return maxSum;
