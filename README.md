@@ -226,6 +226,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2085-count-common-words-with-one-occurrence](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2090-k-radius-subarray-averages/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2134-minimum-swaps-to-group-all-1s-together-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2134-minimum-swaps-to-group-all-1s-together-ii/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
@@ -783,6 +784,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [1544-make-the-string-great](https://github.com/Shobhan-04/leetcode-solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Shobhan-04/leetcode-solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1653-minimum-deletions-to-make-string-balanced](https://github.com/Shobhan-04/leetcode-solutions/tree/main/1653-minimum-deletions-to-make-string-balanced/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2434-using-a-robot-to-print-the-lexicographically-smallest-string/) | Medium |
 | [2696-minimum-string-length-after-removing-substrings](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
@@ -1068,6 +1070,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0503-next-greater-element-ii/) | Medium |
+| [2104-sum-of-subarray-ranges](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 ## Flow Network
 | Problem Name | Difficulty |
