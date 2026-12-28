@@ -290,6 +290,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3852-smallest-pair-with-different-frequencies](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
 | [3866-first-unique-even-element](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3866-first-unique-even-element/) | Easy |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4048-count-values-with-equally-spaced-occurrences-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4048-count-values-with-equally-spaced-occurrences-i/) | Easy |
 | [4049-count-values-with-equally-spaced-occurrences-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4049-count-values-with-equally-spaced-occurrences-ii/) | Medium |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
@@ -710,6 +711,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2848-points-that-intersect-with-cars](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2848-points-that-intersect-with-cars/) | Easy |
 | [2947-count-beautiful-substrings-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2947-count-beautiful-substrings-i/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
