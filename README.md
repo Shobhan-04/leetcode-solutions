@@ -268,6 +268,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3164-find-the-number-of-good-pairs-ii/) | Medium |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3375-minimum-operations-to-make-array-values-equal-to-k/) | Easy |
@@ -435,6 +436,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3158-find-the-xor-of-numbers-which-appear-twice/) | Easy |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3162-find-the-number-of-good-pairs-i/) | Easy |
 | [3164-find-the-number-of-good-pairs-ii](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3164-find-the-number-of-good-pairs-ii/) | Medium |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3375-minimum-operations-to-make-array-values-equal-to-k/) | Easy |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/) | Easy |
@@ -667,6 +669,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2586-count-the-number-of-vowel-strings-in-range/) | Easy |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
+| [3184-count-pairs-that-form-a-complete-day-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3184-count-pairs-that-form-a-complete-day-i/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
