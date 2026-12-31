@@ -2,25 +2,26 @@ class Solution:
     def kthDistinct(self, arr: list[str], k: int) -> str:
         '''
             Time complexity = O(n), 
-            Space complexity = O(n) -> Auxilliary space for the count_dict.
+            Space complexity = O(n) -> Auxiliary space for the count_dict.
         '''
 
         n = len(arr)
-
-        # Count the frequency of the array elements :-
         count_dict = Counter(arr)
 
-        i, distinct_count = 0, 0
-        kTh_distinct_str = ""
+        distinct_count = 0
+        k_th_distinct_string = ""
+
+        i = 0
 
         while(i < n) : # O(n)
-            arr_elem = arr[i]
-            if(count_dict.get(arr_elem) == 1) :
+            str_elem = arr[i]
+
+            if(count_dict[str_elem] == 1) :
                 distinct_count += 1
 
                 if(distinct_count == k) :
-                    kTh_distinct_str = arr_elem
+                    k_th_distinct_string = arr[i]
 
-            i += 1
-        
-        return "" if(kTh_distinct_str == "") else kTh_distinct_str 
+            i += 1 
+
+        return k_th_distinct_string
