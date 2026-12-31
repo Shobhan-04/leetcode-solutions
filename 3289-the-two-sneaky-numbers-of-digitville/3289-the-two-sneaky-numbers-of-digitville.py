@@ -1,22 +1,30 @@
 class Solution:
     def getSneakyNumbers(self, nums: List[int]) -> List[int]:
         '''
-            Brute force approach :-
-            
+            Optimized approach :-
+
                 Time complexity = O(n), 
-                Space complexity = O(n)
+                Space complexity = O(1) 
         '''
 
         n = len(nums)
 
-        freq_dict = Counter(nums)
         result = [0] * 2
-        idx = 0
+        idx = 0  
 
-        for elem, freq_elem in freq_dict.items() :
-            
-            if(freq_elem == 2) :
-                result[idx] = elem
+        for i in range(n) : # O(n)
+            num = nums[i]
+            val = (num % n)
+
+            if(nums[val] >= n) :
+                result[idx] += val
+                
+                if(idx == 2) :
+                    break
+
                 idx += 1
-            
+
+            else :
+                nums[val] += n
+        
         return result
