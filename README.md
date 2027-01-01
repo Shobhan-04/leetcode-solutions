@@ -279,6 +279,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -447,6 +448,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3375-minimum-operations-to-make-array-values-equal-to-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3375-minimum-operations-to-make-array-values-equal-to-k/) | Easy |
 | [3396-minimum-number-of-operations-to-make-elements-in-array-distinct](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3396-minimum-number-of-operations-to-make-elements-in-array-distinct/) | Easy |
 | [3487-maximum-unique-subarray-sum-after-deletion](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3487-maximum-unique-subarray-sum-after-deletion/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3542-minimum-operations-to-convert-all-elements-to-zero](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3542-minimum-operations-to-convert-all-elements-to-zero/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
@@ -749,6 +751,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [1985-find-the-kth-largest-integer-in-the-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/1985-find-the-kth-largest-integer-in-the-array/) | Medium |
 | [2342-max-sum-of-a-pair-with-equal-sum-of-digits](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2342-max-sum-of-a-pair-with-equal-sum-of-digits/) | Medium |
 | [2974-minimum-number-game](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2974-minimum-number-game/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Quickselect
 | Problem Name | Difficulty |
@@ -906,6 +909,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2974-minimum-number-game](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3360-stone-removal-game](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3360-stone-removal-game/) | Easy |
 | [3379-transformed-array](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3379-transformed-array/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3726-remove-zeros-in-decimal-representation/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3894-traffic-signal-color](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
@@ -1033,6 +1037,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [0234-palindrome-linked-list](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1112,6 +1117,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shobhan-04/leetcode-solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
@@ -1125,4 +1131,8 @@ This repository is continuously updated as I solve more problems and strengthen 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/Shobhan-04/leetcode-solutions/tree/main/0278-first-bad-version/) | Easy |
+## Doubly-Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3507-minimum-pair-removal-to-sort-array-i/) | Easy |
 <!---LeetCode Topics End-->
