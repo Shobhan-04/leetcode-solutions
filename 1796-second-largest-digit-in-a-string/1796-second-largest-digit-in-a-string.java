@@ -1,28 +1,26 @@
 class Solution {
     public int secondHighest(String s) {
         /* 
-            Time complexity = O(n), 
-            Space complexity = O(1) 
+            Optimal :-
+            
+                Time complexity = O(n), 
+                Space complexity = O(1) 
         */
 
         int n = s.length();
-        HashSet<Character> numSet = new HashSet<>(); 
+        int largest = -1, secondLargest = -1;
 
         for(int i = 0; i < n; i++){
             char sCh = s.charAt(i);
-            if(Character.isDigit(sCh)) numSet.add(sCh);
-        }
+            if(!Character.isDigit(sCh)) continue;
+    
+            int sNum = (sCh - '0');
 
-        int largest = -1, secondLargest = -1;
-
-        for(char numCh : numSet){
-            int num = (numCh - '0');
-
-            if(num > largest){
+            if(sNum > largest){
                 secondLargest = largest;
-                largest = num;
-            }else if(num > secondLargest){
-                secondLargest = num;
+                largest = sNum;
+            }else if(sNum < largest && sNum > secondLargest){
+                secondLargest = sNum;
             }
         }
 
