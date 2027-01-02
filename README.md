@@ -284,6 +284,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
+| [3606-coupon-code-validator](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3606-coupon-code-validator/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
@@ -453,6 +454,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3591-check-if-any-element-has-prime-frequency/) | Easy |
+| [3606-coupon-code-validator](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3606-coupon-code-validator/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -576,6 +578,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2947-count-beautiful-substrings-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2947-count-beautiful-substrings-i/) | Medium |
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3083-existence-of-a-substring-in-a-string-and-its-reverse/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3606-coupon-code-validator](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3606-coupon-code-validator/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
 | [3894-traffic-signal-color](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3931-check-adjacent-digit-differences](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3931-check-adjacent-digit-differences/) | Easy |
@@ -628,6 +631,7 @@ This repository is continuously updated as I solve more problems and strengthen 
 | [2974-minimum-number-game](https://github.com/Shobhan-04/leetcode-solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3551-minimum-swaps-to-sort-by-digit-sum/) | Medium |
+| [3606-coupon-code-validator](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3606-coupon-code-validator/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3684-maximize-sum-of-at-most-k-distinct-elements/) | Easy |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Shobhan-04/leetcode-solutions/tree/main/3727-maximum-alternating-sum-of-squares/) | Medium |
